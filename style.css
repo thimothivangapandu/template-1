@@ -1,0 +1,47 @@
+.container{
+    display: grid;
+    border: 2px solid red;
+    
+    gap: 10px;
+    grid-template-columns: 1fr 2fr 2fr;
+    grid-template-rows: 100px 150px 150px 100px;
+   
+}
+.container div{
+    font-size: 30px;
+    align-content: center;
+    text-align: center;
+}
+.header{
+    
+    background-color: rgb(9, 249, 1);
+    grid-column: 1/4;
+}
+.lside{
+    
+    background-color: rgb(9, 249, 1);
+    grid-row: 2/4;
+}
+.child-1{
+    
+    background-color: rgb(9, 249, 1);
+    grid-column: 2/4;
+    grid-row: 2/3;
+}
+.child-2{
+    
+    background-color: rgb(9, 249, 1);
+    grid-column: 2/3;
+    grid-row: 3/4;
+}
+.child-3{
+    
+    background-color: rgb(9, 249, 1);
+    grid-column: 3/4;
+    grid-row: 3/4;
+}
+.footer{
+   
+    background-color: rgb(9, 249, 1);
+    grid-column: 1/4;
+}
